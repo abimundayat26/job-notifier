@@ -8513,7 +8513,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.ashbyhq.com/baseten/58d7d8e6-86ee-43a1-baec-3dddcb661d51/application?embed=true"
   },
   "basis research institute|electronics & sensing engineer intern - contractor|new york, ny": {
@@ -19265,7 +19265,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160686479"
   },
   "dreamworks animation|advertising & partnerships: data science intern|new york, ny": {
@@ -19305,7 +19305,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160650767"
   },
   "dreamworks animation|media tech: data \u2013 ai & machine learning intern|universal city, la": {
@@ -19315,7 +19315,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160649935"
   },
   "dreamworks animation|media tech: product & engineering intern|new york, ny": {
@@ -19325,7 +19325,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809"
   },
   "dreamworks animation|software engineer intern|new york, ny": {
@@ -19335,7 +19335,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160659459"
   },
   "dreamworks animation|software engineer intern|universal city, la": {
@@ -19355,7 +19355,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160661249"
   },
   "dreamworks animation|studio operations \u2013 data analytics intern|universal city, la": {
@@ -19365,7 +19365,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160648109"
   },
   "drivetime|data analytics intern|dallas, tx; tempe, az": {
@@ -36768,7 +36768,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Product-Management-Intern--Insurance_R118879"
   },
   "lexisnexis risk solutions|product manager intern - government|alpharetta, ga": {
@@ -38448,7 +38448,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1"
   },
   "manulife financial|software engineer intern - software engineering|waterloo, on, canada": {
@@ -44395,7 +44395,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-One-Nationwide-Plaza/Summer-2027-State-Product-Analyst-Intern---Personal-Lines_099794"
   },
   "natwest group|engineering intern|bristol, uk": {
@@ -44737,7 +44737,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529"
   },
   "ncr atleos|ai engineer intern|dundee, uk": {
@@ -46401,7 +46401,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1"
   },
   "northrop grumman|software engineer intern|colorado springs, co": {
@@ -54168,6 +54168,16 @@
     "status": "open",
     "url": "https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0/application?embed=true"
   },
+  "preference model|research fellow - alignment & safety|san francisco, ca": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true"
+  },
   "pricewaterhousecoopers (pwc)|state and local tax intern - salt - data engineering|chicago, il; dallas, tx; houston, tx; nyc; rosemont, il; washington, dc": {
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -57887,6 +57897,16 @@
     "status": "closed",
     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Welwyn/AI---Digitalisation-Intern-Graduate-PSD_202610-127162"
   },
+  "roche|computational science and informatics intern - computational science and informatics - pathology lab solution|santa clara, ca": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666"
+  },
   "roche|computational science intern|santa clara, ca": {
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-05",
@@ -58744,7 +58764,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electro-Optics-Systems-Engineer-Intern--Summer-2027-_01880582"
   },
   "rtx|electronic warfare electrical engineer intern|goleta, ca": {
@@ -61288,6 +61308,16 @@
     ],
     "status": "open",
     "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/4895007008"
+  },
+  "seven research|machine learning engineer intern|new york, ny": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"
   },
   "seven research|quantitative researcher intern|new york, ny": {
     "first_seen": "2026-08-28",
@@ -64816,7 +64846,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807/application?embed=true"
   },
   "surepoint ag systems|drone imaging agronomy intern|manhattan, ks": {
@@ -65766,6 +65796,16 @@
     ],
     "status": "open",
     "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"
+  },
+  "tactile medical|payer relations intern|minneapolis, mn": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009"
   },
   "tactile medical|salesforce software engineer intern|minneapolis, mn": {
     "first_seen": "2026-12-05",
@@ -72773,7 +72813,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148"
   },
   "trimble|ai developer intern|dayton, oh": {
