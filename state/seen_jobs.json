@@ -401,7 +401,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Technology-Summer-Analyst---Various-Locations---NAELFY27_R00355981"
   },
   "aci worldwide|technology intern|norcross, ga": {
@@ -421,7 +421,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://job-boards.greenhouse.io/acluinternships/jobs/8919540002"
   },
   "acron aviation|software engineer intern|st. petersburg, fl": {
@@ -1254,7 +1254,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://www.akunacapital.com/careers/job/8018853/?gh_jid=8018853"
   },
   "akuna capital|quantitative development & strategy intern|chicago, il": {
@@ -1584,7 +1584,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501"
   },
   "altalink|project support co-op|calgary, ab, canada": {
@@ -1644,7 +1644,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512"
   },
   "altera|fpga design verification intern|toronto, on, canada": {
@@ -1789,12 +1789,12 @@
   },
   "altice usa|mobile device product management intern|bethpage, ny": {
     "first_seen": "2026-11-11",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-08",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://www.optimumcareers.com/job/Bethpage-Intern-Mobile-Device-Product-Management-NY-11714/1434760800/?ats=successfactors"
   },
   "altice usa|operations data analyst intern|bethpage, ny": {
@@ -4508,7 +4508,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--IT-Data--Analytics----Automation_2026-1414"
   },
   "apple|adaptive modeling speech intern|cambridge, uk": {
@@ -5690,7 +5690,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://arlo.wd12.myworkdayjobs.com/External_Careers/job/Richmond-BC-Canada/Firmware-Developer-Co-op_JR100445"
   },
   "arlo technologies|hardware engineer co-op|richmond, bc, canada": {
@@ -5836,6 +5836,16 @@
     ],
     "status": "open",
     "url": "https://job-boards.greenhouse.io/artefactnoram/jobs/8958076002"
+  },
+  "arthur j. gallagher & co.|actuarial intern|leeds, uk": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us"
   },
   "arthur j. gallagher & co.|data analytics intern|rolling meadows, il": {
     "first_seen": "2026-08-28",
@@ -7413,7 +7423,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer-Internship---Summer-2027_R_14772"
   },
   "auto-owners insurance|business intelligence engineer intern|lansing, mi": {
@@ -7423,7 +7433,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Engineering-Intern---Summer-2027_R_14662"
   },
   "auto-owners insurance|data engineering intern - summer 2027|lansing, mi": {
@@ -7617,6 +7627,16 @@
     ],
     "status": "open",
     "url": "https://careers.axa.com/jobs/25498?icims=1"
+  },
+  "axcelis technologies|data scientist co-op|beverly, ma": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184"
   },
   "axcelis technologies|manufacturing test development engineer co-op|beverly, ma": {
     "first_seen": "2026-09-30",
@@ -8127,7 +8147,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Treasury---Payment-Solutions-Strategy-Internship--Summer-2027--4-months-_R260031382-1"
   },
   "bank of montreal|ux/ui designer co-op intern|toronto, on, canada": {
@@ -8160,6 +8180,16 @@
     ],
     "status": "open",
     "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Workforce-Analyst--Winter-2027--Co-op-Internship----8-Months_R260031954"
+  },
+  "banner engineering|electrical engineer intern|plymouth, mn": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2"
   },
   "barclays|client data & engineering group summer intern - chief client office|new york, ny": {
     "first_seen": "2026-10-31",
@@ -12713,7 +12743,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528"
   },
   "cae|data specialist intern|montreal, qc, canada": {
@@ -14505,7 +14535,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us"
   },
   "chirp robotics|hardware intern - electrical - embedded systems|torrance, ca": {
@@ -15857,7 +15887,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Software-Engineering-Fellowship---Summer-2027_34824"
   },
   "cmi media group|business insights intern|chicago, il": {
@@ -17143,7 +17173,7 @@
   },
   "crowe|ai engineering intern|chicago, il": {
     "first_seen": "2026-08-28",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-12-08",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2026-Internships",
@@ -17737,7 +17767,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.ashbyhq.com/dandy/52bcfe21-dfa6-4669-8b58-b995c6e97b31/application?embed=true"
   },
   "dandy|software engineering intern|new york, ny": {
@@ -18477,7 +18507,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007"
   },
   "doctors without borders|data science intern|new york, ny": {
@@ -19181,7 +19211,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec/application?embed=true"
   },
   "drivewealth|ai consulting associate program product owner intern|chicago, il": {
@@ -19950,7 +19980,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Data-AI-Engineering-Intern-Summer-2027/216238"
   },
   "electronic arts|gameplay software engineer co-op|vancouver, bc, canada": {
@@ -20080,7 +20110,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774"
   },
   "elire|ai data science consulting intern - knowledge graphs & enterprise data|minneapolis, mn; remote in usa": {
@@ -21811,7 +21841,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/San-Jose/Software-Development-Engineer-Intern--San-Jose--CA-_RP1039076"
   },
   "f5|software development engineer intern|seattle, wa": {
@@ -21821,7 +21851,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Seattle/Software-Development-Engineer-Intern--Seattle--WA-_RP1039073"
   },
   "fab2|automation software engineer intern - winter|austin, tx; sf": {
@@ -22308,7 +22338,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://recruiting.ultipro.com/fid1002/JobBoard/f4c0b704-935f-13c8-e696-6c4aa3318a47/OpportunityDetail?opportunityId=43cf33e0-3efc-43f2-9ddd-4cf8052217b0"
   },
   "fidelity investments|quantitative development & data science intern|boston, ma; jersey city, nj; merrimack, nh": {
@@ -22408,7 +22438,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://boards.greenhouse.io/figma/jobs/6178851004"
   },
   "figma|data science intern|nyc; sf": {
@@ -23188,12 +23218,12 @@
   },
   "fortrea|aiml rapid development studio intern|remote in usa": {
     "first_seen": "2026-11-10",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-12-08",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/AIML-Rapid-Development-Studio-Internship_266655"
   },
   "fortune brands|product management intern - b2b security|deerfield, il": {
@@ -25432,6 +25462,16 @@
     ],
     "status": "closed",
     "url": "https://gnw.wd1.myworkdayjobs.com/GNW/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367-1"
+  },
+  "geoprobe systems|software development intern|salina, ks": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://apply.workable.com/geoprobe/j/C17B5D6E69/apply"
   },
   "georgian partners growth|ai/ml engineer intern|toronto, on, canada": {
     "first_seen": "2026-08-28",
@@ -28192,7 +28232,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.hfsinclair.com/job/Dallas-Monitoring-and-Optimization-Engineer-Intern-TX-75219/1430069700/?ats=successfactors"
   },
   "hiebing|ai agent developer intern|madison, wi": {
@@ -29777,7 +29817,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1"
   },
   "ibotta|business intelligence intern|denver, co": {
@@ -30477,6 +30517,26 @@
     ],
     "status": "closed",
     "url": "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Westchester-IL/Global-Supply-Chain-Data-Science-Intern_Req-40226-1"
+  },
+  "innovative defense technologies|ai software engineer intern|arlington county, arlington, va; mt laurel township, nj": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0?ats=pinpointhq"
+  },
+  "innovative defense technologies|tactical software engineer intern|mt laurel township, nj": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq"
   },
   "innovative systems|software engineer intern/co-op|pittsburgh, pa": {
     "first_seen": "2026-09-04",
@@ -31306,12 +31366,12 @@
   },
   "international|artificial intelligence/machine learning intern|lisle, il": {
     "first_seen": "2026-11-11",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-08",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://careers.international.com/jobs/60456?icims=1&lang=en-us"
   },
   "interplay|ai intern - ai labs|new york, ny": {
@@ -33501,7 +33561,7 @@
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
     "status": "open",
-    "url": "https://jobs.ashbyhq.com/keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313/application?embed=true"
+    "url": "https://jobs.ashbyhq.com/keyrock/5dc81385-337e-471a-9269-baa9fc08005d/application?embed=true"
   },
   "keyrock|defi quant trader intern - credit|brussels, belgium; london, uk": {
     "first_seen": "2026-10-29",
@@ -34946,6 +35006,16 @@
     "status": "open",
     "url": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002"
   },
+  "kroll bond rating agency|quantitative modeling intern|new york, ny": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002"
+  },
   "kyndryl|marketing intern - marketing analysis|new york, ny": {
     "first_seen": "2026-10-10",
     "last_seen": "2026-11-27",
@@ -34973,7 +35043,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305"
   },
   "l.l.bean|software developer intern|freeport, me": {
@@ -36656,7 +36726,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161930950"
   },
   "linkup|member of technical staff intern|new york, ny": {
@@ -36706,7 +36776,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Intern--Data-IT_R9676"
   },
   "little caesars enterprises|developer it intern|detroit, mi": {
@@ -37491,7 +37561,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/M3USA/744000148244649"
   },
   "mach9|perception intern|san francisco, ca": {
@@ -37564,6 +37634,16 @@
     "status": "open",
     "url": "https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92293"
   },
+  "madison international realty|business analytics intern|new york, ny": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://madisonint.bamboohr.com/careers/21/"
+  },
   "maersk|insights & analytics intern|santa fe springs, ca": {
     "first_seen": "2026-11-28",
     "last_seen": "2026-12-08",
@@ -37571,7 +37651,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969-2"
   },
   "magna|adas feature owner intern - systems organization|southfield, mi": {
@@ -37899,6 +37979,16 @@
     "status": "open",
     "url": "https://careers.dovercorporation.com/job/Keene-Software-Engineer-Intern-NH-03431/1404722033"
   },
+  "marmon holdings|ai development intern - data services|chicago, il": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1"
+  },
   "marmon holdings|ai intern|sauget, il": {
     "first_seen": "2026-08-31",
     "last_seen": "2026-11-23",
@@ -37942,6 +38032,16 @@
     ],
     "status": "open",
     "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_MSIP_Internships/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453"
+  },
+  "marmon holdings|erp data reporting intern|chicago, il": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1"
   },
   "marriott vacations worldwide|corporate information technology intern|orlando, fl": {
     "first_seen": "2026-11-03",
@@ -39004,7 +39104,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f"
   },
   "mda space|engineering student intern - digital electronics test station design|sainte-anne-de-bellevue, qc, canada": {
@@ -39214,6 +39314,16 @@
     ],
     "status": "open",
     "url": "https://careers.medpace.com/jobs/12922?icims=1"
+  },
+  "medpace|software development co-op|cincinnati, oh": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://careers.medpace.com/jobs/14082?icims=1&lang=en-us"
   },
   "medtronic|data quality & stewardship apprentice|watford, uk": {
     "first_seen": "2026-11-06",
@@ -40731,7 +40841,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://www.metacareers.com/jobs/1667187061776108"
   },
   "meta|research scientist intern - user modeling and reinforcement learning|bellevue, wa; menlo park, ca": {
@@ -41162,7 +41272,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Minneapolis-MN/Intern---ASIC-Validation_JR111823"
   },
   "micron technology|cmbu product management intern|san jose, ca": {
@@ -41253,7 +41363,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern-Design-Engineer---HIG-HBM_JR112516"
   },
   "micron technology|design engineer intern - pathfinding|folsom, ca; san jose, ca": {
@@ -41364,7 +41474,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Enterprise-SSD-Architecture_JR114108"
   },
   "micron technology|firmware engineer intern|longmont, co": {
@@ -41664,7 +41774,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922"
   },
   "microsoft|product manager intern|redmond, wa": {
@@ -42204,7 +42314,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923"
   },
   "microsoft|software engineer intern - coreai|nyc; redmond, wa; sf": {
@@ -42405,7 +42515,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers-mineralstech.icims.com/jobs/4896/job?mobile=true&needsRedirect=false"
   },
   "minerals technologies|geographic information science intern|belle fourche, sd": {
@@ -42437,6 +42547,26 @@
     ],
     "status": "open",
     "url": "https://job-boards.greenhouse.io/minitab/jobs/8200708003"
+  },
+  "mistral ai|ai scientist intern - agentic engineering - ai4engineering|amsterdam, netherlands; linz, austria; london, uk; munich, germany; \u00eele-de-france, france": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application?embed=true"
+  },
+  "mistral ai|ai scientist intern - physics models|amsterdam, netherlands; linz, austria; london, uk; munich, germany; \u00eele-de-france, france": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application?embed=true"
   },
   "mistral ai|ai scientist intern|london, uk; paris, france; warsaw, poland; z\u00fcrich, switzerland": {
     "first_seen": "2026-11-06",
@@ -42558,7 +42688,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20125"
   },
   "modernizing medicine|software engineer intern|boca raton, fl": {
@@ -43561,6 +43691,16 @@
     "status": "closed",
     "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Remote-Site/Year-Round-Graduate-Internship---AI-Machine-Learning-Time-Series-Modeling_R14589"
   },
+  "national life|data science intern - summer 2027|addison, tx; montpelier, vt": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009"
+  },
   "national life|data science intern|addison, tx; montpelier, vt": {
     "first_seen": "2026-10-15",
     "last_seen": "2026-11-09",
@@ -44187,6 +44327,16 @@
     ],
     "status": "open",
     "url": "https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52"
+  },
+  "nestle|ecommerce intern|new york, ny": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors"
   },
   "netcraft|software engineer intern|bath, uk; london, uk; manchester, uk": {
     "first_seen": "2026-10-29",
@@ -44882,7 +45032,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/National-and-Regional-Carflow-Intern---Summer-2027---Franklin--TN_R00214227"
   },
   "nissan global|people analytics intern|franklin, tn": {
@@ -45055,6 +45205,16 @@
     ],
     "status": "open",
     "url": "https://careers.noblis.org/jobs/28089?icims=1&lang=en-us"
+  },
+  "noblis|computer hardware integration intern|san diego, ca; virginia beach, va": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://careers.noblis.org/jobs/29435?icims=1&lang=en-us"
   },
   "noblis|data innovations intern|reston, va; springfield, va": {
     "first_seen": "2026-11-24",
@@ -45384,7 +45544,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Data-Analyst_R143620"
   },
   "northrop grumman|ai and data analyst intern|falls church, va": {
@@ -46616,7 +46776,7 @@
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
     "status": "open",
-    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989"
+    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994"
   },
   "oclc|test engineer intern|dublin, oh": {
     "first_seen": "2026-12-05",
@@ -48444,6 +48604,26 @@
     "status": "open",
     "url": "https://jobs.lever.co/palantir/3d06b4bc-6a7b-4f73-b5c5-4544354e3d0f"
   },
+  "palantir|endpoint systems engineer|new york, ny": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier2:lever:palantir",
+    "sources": [
+      "tier2:lever:palantir"
+    ],
+    "status": "open",
+    "url": "https://jobs.lever.co/palantir/f28561f3-58a8-459e-a709-779db6b4beb5"
+  },
+  "palantir|endpoint systems engineer|washington, d.c": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier2:lever:palantir",
+    "sources": [
+      "tier2:lever:palantir"
+    ],
+    "status": "open",
+    "url": "https://jobs.lever.co/palantir/2b6793b8-2516-4700-a5b5-a66d86680d2a"
+  },
   "palantir|finance operator intern|new york, ny": {
     "first_seen": "2026-10-31",
     "last_seen": "2026-12-08",
@@ -49178,6 +49358,16 @@
     ],
     "status": "open",
     "url": "https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850"
+  },
+  "palantir|forward deployed software engineer|munich, germany": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier2:lever:palantir",
+    "sources": [
+      "tier2:lever:palantir"
+    ],
+    "status": "open",
+    "url": "https://jobs.lever.co/palantir/a8eb96f4-e39b-4c0f-b42e-610165b88f34"
   },
   "palantir|forward deployed software engineer|new york, ny": {
     "first_seen": "2026-08-31",
@@ -51126,6 +51316,16 @@
     "status": "closed",
     "url": "https://jobs.lever.co/palantir/40d0499b-e2ec-42cc-8a19-c454ed510195"
   },
+  "palantir|support engineer|miami, fl": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier2:lever:palantir",
+    "sources": [
+      "tier2:lever:palantir"
+    ],
+    "status": "open",
+    "url": "https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a"
+  },
   "palantir|support engineer|new york, ny": {
     "first_seen": "2026-08-31",
     "last_seen": "2026-12-08",
@@ -51135,6 +51335,16 @@
     ],
     "status": "open",
     "url": "https://jobs.lever.co/palantir/838bce97-415d-4cdc-95ea-904005feb131"
+  },
+  "palantir|support engineer|washington, d.c": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier2:lever:palantir",
+    "sources": [
+      "tier2:lever:palantir"
+    ],
+    "status": "open",
+    "url": "https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634"
   },
   "palantir|talent coordinator|london, united kingdom": {
     "first_seen": "2026-08-31",
@@ -52006,7 +52216,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Autonomous-Processing-Research---Development-Internship_REQ_0000084114-1"
   },
   "pennsylvania state university|computer science researcher|university park, state college, pa": {
@@ -52300,7 +52510,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://peraton.jibeapply.com/jobs/171537?icims=1"
   },
   "pernod ricard, cr\u00e9ateurs de convivialit\u00e9|data & business transformation placement intern|london, uk": {
@@ -52776,7 +52986,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080"
   },
   "pinterest|software engineer intern|remote in usa": {
@@ -52866,7 +53076,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://www.playfly.com/careers?gh_jid=4486378009"
   },
   "plot technologies|applied ai co-op|new york, ny": {
@@ -53961,7 +54171,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://qualcomm.eightfold.ai/careers/job/446721862429"
   },
   "qualcomm|ai software systems co-op intern|toronto, on, canada": {
@@ -53971,7 +54181,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://qualcomm.eightfold.ai/careers/job/446721862430"
   },
   "qualcomm|ai/machine learning intern - interim engineering intern - sw|markham, on, canada": {
@@ -54021,7 +54231,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://qualcomm.eightfold.ai/careers/job/446721829439"
   },
   "qualcomm|camera design implementation intern|vancouver, bc, canada": {
@@ -55069,6 +55279,16 @@
     ],
     "status": "open",
     "url": "https://apply.workable.com/raveaerospace/j/181611F66A/apply"
+  },
+  "rave aerospace|product management intern|brea, ca": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://apply.workable.com/raveaerospace/j/3DB5554B06/apply"
   },
   "rave aerospace|software engineer intern|laramie, wy": {
     "first_seen": "2026-09-16",
@@ -56352,7 +56572,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.rivian.com/jobs/33874?icims=1"
   },
   "rivian|electronics design engineer co-op intern - electronics design|palo alto, ca": {
@@ -56382,7 +56602,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.rivian.com/jobs/33810?icims=1"
   },
   "rivian|engineer intern co-op - ml compilers|palo alto, ca": {
@@ -56402,7 +56622,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.rivian.com/jobs/34059?icims=1"
   },
   "rivian|engineering intern co-op - machine learning hardware|palo alto, ca": {
@@ -56412,7 +56632,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.rivian.com/jobs/33820?icims=1"
   },
   "rivian|engineering intern/co-op - design verification - neural engine|palo alto, ca": {
@@ -57475,7 +57695,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Advanced-Effector-Guidance-Systems-Electrical-Engineer-Intern--Summer-2027-_01870393-1"
   },
   "rtx|aftermarket & sustainment engineering methods engineering intern|east hartford, ct": {
@@ -58578,7 +58798,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Software-Engineering-Intern_R26_000688"
   },
   "sambanova systems|ai performance engineer intern|austin, tx; san jose, ca": {
@@ -59420,7 +59640,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171692"
   },
   "schonfeld|dmfi intern|new york, ny": {
@@ -60278,7 +60498,7 @@
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
     "status": "open",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006"
+    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006"
   },
   "sharkninja|product strategy & development co-op|needham, ma": {
     "first_seen": "2026-10-29",
@@ -60617,7 +60837,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careersus-shure.icims.com/jobs/4967/job?mobile=true&needsRedirect=false"
   },
   "shure|artificial intelligence engineer intern|niles, il": {
@@ -61331,7 +61551,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false"
   },
   "skyband systems|avionics hardware & test engineer intern|kirkland, wa": {
@@ -61671,7 +61891,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.skyworksinc.com/job/San-Jose-Electronic-Design-Automation-WinterSpring-Co-Op-(Jan-June-'27)-CA-95134/1431890800/?ats=successfactors"
   },
   "skyworks|firmware co-op|united states": {
@@ -61911,7 +62131,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.skyworksinc.com/job/Newbury-Park-RFIC-Design-WinterSpring-Co-Op-(Jan-June-'27)-CA-91320/1444696000/?ats=successfactors"
   },
   "skyworks|semiconductor module design co-op|irvine, ca": {
@@ -64560,7 +64780,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Robot-Manipulation_R8278"
   },
   "symbotic|robot perception co-op|wilmington, ma": {
@@ -64570,7 +64790,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1"
   },
   "symbotic|robot perception|wilmington, ma": {
@@ -67548,7 +67768,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electrical-Characterization-Graduate-Intern_R017278"
   },
   "the aerospace corporation|electronic components lab intern|el segundo, ca": {
@@ -68564,6 +68784,16 @@
     ],
     "status": "open",
     "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587"
+  },
+  "thorlabs|graduate software engineering scholarship programme intern|ely, uk": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply"
   },
   "thornton tomasetti|ai & computer vision intern|new york, ny": {
     "first_seen": "2026-12-01",
@@ -70507,22 +70737,22 @@
   },
   "tiktok|seller content project intern|los angeles, ca": {
     "first_seen": "2026-10-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-08",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://lifeattiktok.com/search/7699387964317600053"
   },
   "tiktok|seller content project intern|new york, ny": {
     "first_seen": "2026-10-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-08",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://lifeattiktok.com/search/7699388672743950645"
   },
   "tiktok|seller growth strategy & analytics intern - tiktok shop|london, uk": {
@@ -71060,7 +71290,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/New-York---225-Liberty-Street/Index-Research-Intern_R-6743"
   },
   "tobogganlabs|data science intern|qu\u00e9bec city, qc, canada": {
@@ -71070,7 +71300,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://job-boards.greenhouse.io/tobogganlabs/jobs/8012583003"
   },
   "together ai|research intern - frontier agents|san francisco, ca": {
@@ -71170,7 +71400,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2254-1"
   },
   "torch technologies|electrical engineering intern|huntsville, al": {
@@ -71180,7 +71410,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255"
   },
   "toshiba global commerce solutions|ai automation & revenue ops intern|durham, nc": {
@@ -72750,7 +72980,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11656"
   },
   "uline|international operations analyst intern|pleasant prairie, wi": {
@@ -73474,6 +73704,16 @@
     "status": "open",
     "url": "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Troy-MI/Systems-Engineering-Co-Op--Software-_REQ2026071241"
   },
+  "validus risk management|macro strategies intern co-op|toronto, on, canada": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply"
+  },
   "valmont|ai and data engineering intern|omaha, ne": {
     "first_seen": "2026-10-29",
     "last_seen": "2026-12-08",
@@ -73939,7 +74179,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499"
   },
   "veradigm|client success analytics intern|raleigh, nc": {
@@ -74236,7 +74476,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279257"
   },
   "vertiv|energy storage product management intern|delaware, oh": {
@@ -74580,7 +74820,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://viatris.wd5.myworkdayjobs.com/External/job/United-States-Remote-Office/Student-Worker_R5674339"
   },
   "viavi solutions|digital hardware engineer intern|lenexa, ks": {
@@ -74805,7 +75045,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Yankton-SD/R-D-Engineering-Intern_JR-21904"
   },
   "vital lyfe|software engineer intern|torrance, ca": {
@@ -74977,7 +75217,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Risk-Analytics-and-Reporting_JR0033364"
   },
   "voyager technologies|software engineer intern|long beach, ca": {
@@ -76031,6 +76271,26 @@
     ],
     "status": "open",
     "url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true"
+  },
+  "wayve|research scientist intern - gaia world models|london, uk": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true"
+  },
+  "wayve|research scientist intern - reward models & reinforcement learning|london, uk": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc/application?embed=true"
   },
   "wayve|spatial ai intern|sunnyvale, ca; vancouver, bc, canada": {
     "first_seen": "2026-12-02",
@@ -77692,7 +77952,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.ashbyhq.com/zus-health/985c43c5-3c2a-4174-831d-b53ef0d6308c/application?embed=true"
   },
   "zus health|platform software engineering co-op|boston, ma": {
