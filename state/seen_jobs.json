@@ -6847,6 +6847,16 @@
     "status": "open",
     "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731410005"
   },
+  "astera labs|signal integrity engineer intern|san jose, ca": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005"
+  },
   "astera labs|signal integrity solutions architect intern|san jose, ca": {
     "first_seen": "2026-10-23",
     "last_seen": "2026-12-15",
@@ -17528,7 +17538,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294684"
   },
   "csx|intermodal intern - summer 2027 - paid|jacksonville, fl": {
@@ -73813,7 +73823,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false"
   },
   "tyler technologies|software development intern - summer 2027|plano, tx": {
