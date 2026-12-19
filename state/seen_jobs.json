@@ -21579,6 +21579,16 @@
     "status": "closed",
     "url": "https://job-boards.greenhouse.io/exoduspoint/jobs/8806119002"
   },
+  "exowatt|physical systems & ai intern - austin|austin, tx; miami, fl": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply"
+  },
   "exowatt|robotics & physical ai intern|miami, fl": {
     "first_seen": "2026-11-18",
     "last_seen": "2026-12-19",
@@ -31742,6 +31752,26 @@
     ],
     "status": "closed",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Digital-Product-Management_R-15876"
+  },
+  "invesco|early career engineering intern|atlanta, ga": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1"
+  },
+  "invesco|early career intern - engineering|atlanta, ga": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341"
   },
   "invesco|quantitative research intern|new york, ny": {
     "first_seen": "2026-10-17",
@@ -73783,7 +73813,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false"
   },
   "tyler technologies|software development intern - summer 2027|plano, tx": {
