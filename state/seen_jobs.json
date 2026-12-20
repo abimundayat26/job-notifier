@@ -10,6 +10,16 @@
     "status": "open",
     "url": "https://job-boards.greenhouse.io/10alabs/jobs/4203095009"
   },
+  "1x|ai residency intern|san carlos, ca": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application"
+  },
   "3m|business analyst intern - consumer business group|maplewood, mn": {
     "first_seen": "2026-09-15",
     "last_seen": "2026-12-20",
@@ -5805,12 +5815,12 @@
   },
   "asana|software engineer intern|vancouver, bc, canada": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-20",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370"
   },
   "ascend learning|software engineer intern|leawood, ks": {
@@ -7010,12 +7020,12 @@
   },
   "atalanta|forward deployed engineer intern|washington, dc": {
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-20",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8/application?embed=true"
   },
   "atalanta|software engineer intern|washington, dc": {
@@ -12788,22 +12798,22 @@
   },
   "calamos investments|information technology research development intern|naperville, il": {
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-20",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487"
   },
   "calamos investments|it architecture & sales systems intern|naperville, il": {
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-20",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=d9cbb719-b68a-42b7-b40d-d8bf44caec64"
   },
   "calico labs|machine learning and genomics intern|south san francisco, ca": {
@@ -15043,7 +15053,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.cisco.com/global/en/job/2025924"
   },
   "cisive|software development intern|alabama; alaska; arizona; arkansas; california; colorado; concord, nh; delaware; florida; georgia; hawaii; idaho; illinois; indiana; iowa; jackson township, nj; kansas; kentucky; louisiana; maine; maryland; massachusetts; michigan; minnesota; mississippi; missouri; montana; nyc; nebraska; nevada; new mexico; north carolina; north dakota; ohio; oklahoma; oregon; pennsylvania; rhode island; south carolina; south dakota; tennessee; texas; utah; vermont; virginia; washington; washington, dc; waterbury, ct; west virginia; wisconsin; wyoming": {
@@ -23239,12 +23249,12 @@
   },
   "garda capital partners|software engineer intern - c#|wayzata, mn": {
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-20",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004"
   },
   "garmin|cartography technician intern|olathe, ks": {
@@ -29328,6 +29338,16 @@
     "status": "closed",
     "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300"
   },
+  "ia financial group|investment data management and governance analyst student intern|montreal, qc, canada; qu\u00e9bec city, qc, canada": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509"
+  },
   "iat insurance group|data & integration intern|milwaukee, wi": {
     "first_seen": "2026-09-01",
     "last_seen": "2026-12-20",
@@ -30113,7 +30133,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply"
   },
   "ingredion|artificial intelligence & data scientist intern|westchester, il": {
@@ -58505,12 +58525,12 @@
   },
   "sambanova systems|dft engineer intern|austin, tx; san jose, ca": {
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-20",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004"
   },
   "sambanova systems|machine learning engineer intern|austin, tx; san jose, ca": {
@@ -58535,12 +58555,12 @@
   },
   "sambanova systems|physical design engineer intern|austin, tx; san jose, ca": {
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-20",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004"
   },
   "sambanova systems|post-silicon validation engineer intern|austin, tx; san jose, ca": {
@@ -63692,7 +63712,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://stifel.jibeapply.com/jobs/9137?icims=1"
   },
   "stoke space|software intern|kent, wa": {
@@ -65635,12 +65655,12 @@
   },
   "terrapower|ai developer intern|bellevue, wa": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-20",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009"
   },
   "terrapower|digital twin developer intern|bellevue, wa": {
@@ -76550,12 +76570,12 @@
   },
   "wsp|data science intern|exton, pa": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-20",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "closed",
+    "status": "open",
     "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074"
   },
   "wsp|electrical engineering intern - multiple teams|sherbrooke, qc, canada": {
