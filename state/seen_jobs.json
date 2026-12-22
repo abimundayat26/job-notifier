@@ -7731,7 +7731,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003"
   },
   "axon|software engineer intern|london, uk": {
@@ -8725,7 +8725,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1"
   },
   "baxter international|research and development intern - embedded software|round lake, il": {
@@ -8745,7 +8745,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1"
   },
   "bayesian health|data science intern|remote in usa": {
@@ -10473,6 +10473,16 @@
     ],
     "status": "open",
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655"
+  },
+  "bosch home comfort|ai/ml: foundation models intern|sunnyvale, ca": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399"
   },
   "bosch home comfort|artificial intelligence / machine learning: foundation models intern|sunnyvale, ca": {
     "first_seen": "2026-10-10",
@@ -22370,7 +22380,7 @@
   },
   "flagright|product operations intern|london, uk": {
     "first_seen": "2026-08-28",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-22",
     "source": "tier1:SimplifyJobs/Summer2027-Internships",
     "sources": [
       "tier1:SimplifyJobs/Summer2026-Internships",
@@ -23969,7 +23979,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1"
   },
   "general dynamics information technology|artificial intelligence/machine learning intern - defense agencies|falls church, va": {
@@ -27631,7 +27641,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Benefits-Analytics-Intern_JR100866"
   },
   "hitachi energy|component engineering co-op|pittsburgh, pa": {
@@ -33833,6 +33843,16 @@
     "status": "open",
     "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/PROLITH-Applications-Intern_2643111-2"
   },
+  "kla|research intern - high-voltage conditioning & testing|milpitas, ca": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516"
+  },
   "kla|research scientist intern - plasma light source characterization|ann arbor, mi": {
     "first_seen": "2026-10-16",
     "last_seen": "2026-12-22",
@@ -37971,7 +37991,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.ashbyhq.com/maxinsights/5c921b00-e1eb-47d1-8a1b-ca50e5ac926d/application?embed=true"
   },
   "mayo clinic|ai/ml intern - radiation oncology|rochester, mn": {
@@ -42012,7 +42032,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply"
   },
   "mongodb|software engineer intern|austin, tx; nyc; palo alto, ca; sf; seattle, wa": {
@@ -42475,7 +42495,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.msasafety.com/jobs/10586?icims=1&lang=en-us"
   },
   "msa safety|electrical engineering technology intern co-op|cranberry township, pa": {
@@ -42485,7 +42505,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.msasafety.com/jobs/10392?icims=1&lang=en-us"
   },
   "msa safety|electrochemistry intern|cranberry township, pa": {
@@ -54767,7 +54787,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1"
   },
   "regent|commercial business development data intern|north kingstown, ri": {
@@ -56606,6 +56626,76 @@
     "status": "open",
     "url": "https://www.weareroku.com/jobs/8345967?gh_jid=8345967"
   },
+  "rolls-royce motorcars|digitalization software developer intern|woodruff, sc": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors"
+  },
+  "rolls-royce motorcars|e/e analysis co-op|spartanburg, sc": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors"
+  },
+  "rolls-royce motorcars|it innovation & research intern - summer 2027|greenville, sc": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors"
+  },
+  "rolls-royce motorcars|production digitalization intern - data / computer science|woodruff, sc": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors"
+  },
+  "rolls-royce motorcars|quality & data analytics co-op|spartanburg, sc": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors"
+  },
+  "rolls-royce motorcars|quality systems apex co-op|spartanburg, sc": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors"
+  },
+  "rolls-royce motorcars|software engineer co-op - data/ai|greenville, sc": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors"
+  },
   "rolls-royce|fpga engineer intern|glasgow, uk": {
     "first_seen": "2026-11-21",
     "last_seen": "2026-12-21",
@@ -57403,7 +57493,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566"
   },
   "rtx|networking research engineer intern|cambridge, ma": {
@@ -58877,7 +58967,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164"
   },
   "saviynt|research scientist intern|milpitas, ca": {
@@ -59341,6 +59431,246 @@
     ],
     "status": "open",
     "url": "https://careers-sdsurf.icims.com/jobs/20513/job?mobile=true&needsRedirect=false"
+  },
+  "seagate technology|advanced media r&d characterization and recording physicist intern|fremont, ca": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Fremont-Intern,-Advanced-Media-R&D-Characterization-and-Recording-Physicist-CA-94536/1440191600/?ats=successfactors"
+  },
+  "seagate technology|advanced signal processing and embedded engineer intern|longmont, co; shakopee, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Shakopee-Intern-Advanced-Signal-Processing-and-Embedded-Engineer-MN/1454953700/?ats=successfactors"
+  },
+  "seagate technology|afm software and data analytics development intern|united states": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors"
+  },
+  "seagate technology|device physics intern|bloomington, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-(PhD)-MN/1442391800/?ats=successfactors"
+  },
+  "seagate technology|embedded software engineer intern|longmont, co; shakopee, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors"
+  },
+  "seagate technology|embedded software engineering intern|longmont, co; shakopee, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineering-Intern-CO-80501/1440878400/?ats=successfactors"
+  },
+  "seagate technology|engineering intern - technical storage product analysis|longmont, co; shakopee, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors"
+  },
+  "seagate technology|ferroelectric data storage modeling intern|minnesota": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-Ferroelectric-Data-Storage-Modeling-(PhD)-MN/1460317900/?ats=successfactors"
+  },
+  "seagate technology|generative ai & machine learning engineer intern|united states": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors"
+  },
+  "seagate technology|hardware engineering design intern|shakopee, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors"
+  },
+  "seagate technology|it intern|londonderry, uk": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors"
+  },
+  "seagate technology|machine learning intern|londonderry, uk": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-AI-Machine-Learning-Intern/1456355900/?ats=successfactors"
+  },
+  "seagate technology|manufacturing execution systems intern|londonderry, uk": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-Manufacturing-Execution-Systems-Intern/1456793500/?ats=successfactors"
+  },
+  "seagate technology|micromagnetic modeler intern - advanced data storage, phd|united states": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-Advanced-Data-Storage-Micromagnetic-Modeler-(PhD)-MN/1460321900/?ats=successfactors"
+  },
+  "seagate technology|nft optimization in comsol intern|united states": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-NFT-Optimization-in-Comsol-Internship-Summer-2027-MN/1456870800/?ats=successfactors"
+  },
+  "seagate technology|physical intelligence engineer intern|shakopee, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453520200/?ats=successfactors"
+  },
+  "seagate technology|physical intelligence engineering intern|shakopee, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors"
+  },
+  "seagate technology|reader characterization intern|united states": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-Reader-Characterization-Intern-Summer-2027-MN/1443691900/?ats=successfactors"
+  },
+  "seagate technology|recording subsystem modeling and optimization intern|united states": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-Recording-Subsystem-Modeling-and-Optimization-Internship-Summer-2027-MN/1456888500/?ats=successfactors"
+  },
+  "seagate technology|research & development intern - maths & physics|londonderry, uk": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-Research-&-Development-Intern-(Maths-&-Physics)/1457091600/?ats=successfactors"
+  },
+  "seagate technology|research intern - ml and security|shakopee, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors"
+  },
+  "seagate technology|semiconductor equipment engineering intern|united states": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors"
+  },
+  "seagate technology|software engineer intern - edge engineering, client software|bloomington, mn; edina, mn; fremont, ca; longmont, co; remote in usa; shakopee, mn": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors"
+  },
+  "seagate technology|summer intern - gpu-accelerated atomistic magnetic modeling|united states": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors"
   },
   "seaman corporation|product management & pricing intern|wooster, oh": {
     "first_seen": "2026-12-15",
@@ -61248,7 +61578,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.skyworksinc.com/job/Andover-RF-Design-Engineering-Co-Op-(Jan-June-'27)-MA-01810/1431943000/?ats=successfactors"
   },
   "skyworks|radio frequency front end modules co-op|united states": {
@@ -63567,7 +63897,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614"
   },
   "sun life|business operations software engineer co-op|hartford, ct; kansas city, mo; milwaukee, wi; portland, me; wellesley, ma": {
@@ -64082,7 +64412,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://synopsys.avature.net/careers/JobDetail/20029"
   },
   "synopsys|materials data intern|cambridge, uk": {
@@ -66118,6 +66448,16 @@
     ],
     "status": "open",
     "url": "https://www.tesla.com/careers/search/job/281473"
+  },
+  "tesla|software engineer intern - integration tools|palo alto, ca": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://www.tesla.com/careers/search/job/293543"
   },
   "tesla|software engineer intern - it apps|fremont, ca": {
     "first_seen": "2026-09-10",
@@ -71733,7 +72073,7 @@
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
     "status": "open",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1"
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295"
   },
   "trimble|software engineer intern|atlanta, ga; dayton, oh; knoxville, tn; lake oswego, or; portsmouth, nh; princeton, nj; sunnyvale, ca; westminster, co": {
     "first_seen": "2026-09-09",
@@ -73531,6 +73871,16 @@
     "status": "open",
     "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007"
   },
+  "verkada|hardware engineer co-op|san mateo, ca": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007"
+  },
   "verkada|mobile software engineer intern|san mateo, ca": {
     "first_seen": "2026-08-28",
     "last_seen": "2026-12-22",
@@ -75152,7 +75502,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198"
   },
   "waymo|software engineer intern - ms/phd - simulation|mountain view, ca": {
@@ -75894,7 +76244,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806"
   },
   "workday|product manager intern|pleasanton, ca": {
