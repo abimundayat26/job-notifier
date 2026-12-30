@@ -10846,7 +10846,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033"
   },
   "booz allen|software engineer intern|mclean, va": {
@@ -18689,7 +18689,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor"
   },
   "data device corporation|electrical engineer intern|poway, ca": {
@@ -18872,6 +18872,116 @@
     ],
     "status": "open",
     "url": "https://careers-daytonfreight.icims.com/jobs/18249/job?mobile=true&needsRedirect=false"
+  },
+  "dc water|engineering and technical services planning intern - multiple teams|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399"
+  },
+  "dc water|facilities asset data analytics intern|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396"
+  },
+  "dc water|gis intern - gis|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394"
+  },
+  "dc water|summer intern - innovation|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392"
+  },
+  "dc water|summer intern - it-data and analytics|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390"
+  },
+  "dc water|summer intern - lfdc inventory data|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384"
+  },
+  "dc water|summer intern - operations asset management|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382"
+  },
+  "dc water|summer intern - pumping data analytics|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402"
+  },
+  "dc water|summer intern project management information systems analyst|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412"
+  },
+  "dc water|water infrastructure intern - water infrastructure|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405"
+  },
+  "dc water|water infrastructure intern|washington, dc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404"
   },
   "dca design international|electronics intern|warwick, uk": {
     "first_seen": "2026-12-29",
@@ -25088,7 +25198,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999"
   },
   "genentech|2027 summer intern - aibt|south san francisco, ca": {
@@ -25218,7 +25328,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040"
   },
   "genentech|computational sciences intern - center of excellence|south san francisco, ca": {
@@ -25238,7 +25348,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043"
   },
   "genentech|generative ai & scientific reasoning intern - ai for biology translation - aibt|south san francisco, ca": {
@@ -27400,7 +27510,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors"
   },
   "graco|ai engineer intern|dayton, mn": {
@@ -50231,7 +50341,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-AI-for-Lab-Operations-TN-37830/1446358200/?ats=successfactors"
   },
   "obsidian entertainment|gameplay engineer intern|irvine, ca": {
@@ -51292,7 +51402,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors"
   },
   "paccar|product & market intelligence intern|renton, wa": {
@@ -61017,7 +61127,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718"
   },
   "roche|north america data support intern|branchburg, nj": {
@@ -63079,7 +63189,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093"
   },
   "samsung research america|2027 spring/summer intern - memory and personalization|mountain view, ca": {
@@ -68704,7 +68814,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496"
   },
   "state street|product internship - data intelligence|cambridge, ma": {
@@ -69650,7 +69760,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967"
   },
   "symbotic|hardware engineer intern - hardware engineering|wilmington, ma": {
@@ -80697,7 +80807,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9207766219014_26&requisitionId=9207766219014_26"
   },
   "vt industries|software development intern|holstein, ia": {
@@ -82854,7 +82964,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923"
   },
   "zoll medical|test development engineering co-op|chelmsford, ma": {
