@@ -5936,6 +5936,16 @@
     "status": "open",
     "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370"
   },
+  "asbury automotive group|software development intern|sandy springs, ga": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source": "tier1:SimplifyJobs/Summer2027-Internships",
+    "sources": [
+      "tier1:SimplifyJobs/Summer2027-Internships"
+    ],
+    "status": "open",
+    "url": "https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983"
+  },
   "ascend learning|software engineer intern|leawood, ks": {
     "first_seen": "2026-12-14",
     "last_seen": "2027-01-01",
@@ -6164,7 +6174,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929"
   },
   "asml|euv software engineer intern|san diego, ca": {
@@ -24674,7 +24684,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770"
   },
   "genentech|technical development intern - pharma - engineering and computer science focus|south san francisco, ca": {
@@ -39407,7 +39417,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101"
   },
   "mann+hummel|product management & market intelligence intern|gastonia, nc": {
@@ -48035,7 +48045,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212"
   },
   "nov|engineering intern - oil & gas industry|midland, tx; odessa, tx": {
@@ -53705,7 +53715,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438"
   },
   "pangram labs|ai research intern|brooklyn, ny; nyc": {
@@ -65283,7 +65293,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://slb.eightfold.ai/careers/job/563499734370973"
   },
   "smartsheet|product management intern - ai experiences team|bellevue, wa": {
@@ -79507,7 +79517,7 @@
     "sources": [
       "tier1:SimplifyJobs/Summer2027-Internships"
     ],
-    "status": "open",
+    "status": "closed",
     "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378"
   },
   "western midstream|operations intern|longmont, co": {
